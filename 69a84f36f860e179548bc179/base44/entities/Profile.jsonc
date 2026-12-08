@@ -1,0 +1,88 @@
+{
+  "name": "Profile",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string"
+    },
+    "display_name": {
+      "type": "string"
+    },
+    "username": {
+      "type": "string"
+    },
+    "bio": {
+      "type": "string"
+    },
+    "belt": {
+      "type": "string",
+      "enum": [
+        "white",
+        "blue",
+        "purple",
+        "brown",
+        "black",
+        "coral",
+        "red"
+      ]
+    },
+    "stripes": {
+      "type": "number"
+    },
+    "weight_class": {
+      "type": "string"
+    },
+    "academy": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "avatar_url": {
+      "type": "string"
+    },
+    "cover_url": {
+      "type": "string"
+    },
+    "following": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of user_emails this user follows"
+    },
+    "instagram": {
+      "type": "string"
+    },
+    "tiktok": {
+      "type": "string"
+    },
+    "youtube": {
+      "type": "string"
+    },
+    "twitter": {
+      "type": "string"
+    },
+    "facebook": {
+      "type": "string"
+    },
+    "website": {
+      "type": "string"
+    },
+    "years_training": {
+      "type": "number"
+    },
+    "hide_compete": {
+      "type": "boolean",
+      "description": "Hide competition achievements from public profile"
+    },
+    "hide_socials": {
+      "type": "boolean",
+      "description": "Hide social links from public profile"
+    }
+  },
+  "required": [
+    "display_name",
+    "belt"
+  ]
+}

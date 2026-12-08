@@ -1,0 +1,56 @@
+{
+  "name": "Competition",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "organizer": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "location": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "gi_nogi": {
+      "type": "string",
+      "enum": [
+        "Gi",
+        "No-Gi",
+        "Both"
+      ]
+    },
+    "registration_url": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "price_range": {
+      "type": "string"
+    },
+    "divisions": {
+      "type": "string"
+    },
+    "is_featured": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "name",
+    "date",
+    "location"
+  ]
+}

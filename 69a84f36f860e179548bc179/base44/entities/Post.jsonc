@@ -1,0 +1,49 @@
+{
+  "name": "Post",
+  "type": "object",
+  "properties": {
+    "author_email": {
+      "type": "string"
+    },
+    "author_name": {
+      "type": "string"
+    },
+    "author_belt": {
+      "type": "string"
+    },
+    "author_avatar": {
+      "type": "string"
+    },
+    "content": {
+      "type": "string"
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "general",
+        "technique",
+        "competition",
+        "training",
+        "gear",
+        "nutrition"
+      ]
+    },
+    "likes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of user emails who liked"
+    },
+    "comments_count": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "content",
+    "category"
+  ]
+}

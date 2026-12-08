@@ -1,0 +1,71 @@
+{
+  "name": "Accomplishment",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string"
+    },
+    "user_name": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "competition_name": {
+      "type": "string"
+    },
+    "result": {
+      "type": "string",
+      "enum": [
+        "1st Place",
+        "2nd Place",
+        "3rd Place",
+        "Gold",
+        "Silver",
+        "Bronze",
+        "Finalist",
+        "Submission Only Win",
+        "Other"
+      ]
+    },
+    "division": {
+      "type": "string"
+    },
+    "weight_class": {
+      "type": "string"
+    },
+    "gi_nogi": {
+      "type": "string",
+      "enum": [
+        "Gi",
+        "No-Gi",
+        "Both"
+      ]
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "location": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string",
+      "description": "Brief caption or description of the highlight"
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "verified": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "title",
+    "competition_name",
+    "result"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "name": "TrainingSession",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "host_email": {
+      "type": "string"
+    },
+    "partner_email": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "matched",
+        "completed",
+        "cancelled"
+      ],
+      "default": "open"
+    },
+    "session_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "session_time": {
+      "type": "string"
+    },
+    "duration_minutes": {
+      "type": "number",
+      "default": 60
+    },
+    "location": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "session_type": {
+      "type": "string",
+      "enum": [
+        "drilling",
+        "sparring",
+        "positional",
+        "open_mat",
+        "technique_study"
+      ],
+      "default": "sparring"
+    },
+    "host_name": {
+      "type": "string"
+    },
+    "partner_name": {
+      "type": "string"
+    },
+    "host_belt": {
+      "type": "string"
+    },
+    "partner_belt": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "title",
+    "session_date",
+    "session_type"
+  ]
+}

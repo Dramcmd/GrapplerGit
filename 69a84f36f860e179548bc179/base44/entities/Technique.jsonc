@@ -1,0 +1,68 @@
+{
+  "name": "Technique",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "guard",
+        "passing",
+        "takedown",
+        "submission",
+        "escape",
+        "sweep",
+        "mount",
+        "back_control",
+        "leg_lock",
+        "other"
+      ],
+      "default": "other"
+    },
+    "position": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "video_url": {
+      "type": "string"
+    },
+    "proficiency": {
+      "type": "string",
+      "enum": [
+        "learning",
+        "drilling",
+        "competent",
+        "sharp"
+      ],
+      "default": "learning"
+    },
+    "user_email": {
+      "type": "string"
+    },
+    "times_drilled": {
+      "type": "number",
+      "default": 0
+    },
+    "last_drilled": {
+      "type": "string",
+      "format": "date"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "name",
+    "category"
+  ]
+}
