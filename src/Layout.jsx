@@ -1,10 +1,10 @@
-const db = globalThis.__B44_DB__ || { auth:{ isAuthenticated: async()=>false, me: async()=>null }, entities:new Proxy({}, { get:()=>({ filter:async()=>[], get:async()=>null, create:async()=>({}), update:async()=>({}), delete:async()=>({}) }) }), integrations:{ Core:{ UploadFile:async()=>({ file_url:'' }) } } };
+import { db } from "@/api/db";
 
 import { Link, useLocation } from "react-router-dom";
 import { createPageUrl } from "@/utils";
 import { useState, useEffect } from "react";
 
-import { Home, Users, Trophy, Calendar, User, Menu, X, Award, Share2, LayoutDashboard, Target, BookOpen, Dumbbell } from "lucide-react";
+import { Home, Users, Trophy, Calendar, User, Menu, X, Share2, LayoutDashboard, Target, BookOpen, Dumbbell } from "lucide-react";
 
 const navItems = [
   { label: "Dashboard", page: "Dashboard", icon: LayoutDashboard },
