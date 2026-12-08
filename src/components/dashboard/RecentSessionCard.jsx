@@ -1,5 +1,5 @@
 import { format } from "date-fns";
-import { Clock, MapPin } from "lucide-react";
+import { Clock } from "lucide-react";
 
 const typeLabels = {
   sparring: "Sparring", drilling: "Drilling", positional: "Positional",

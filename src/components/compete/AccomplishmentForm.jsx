@@ -1,7 +1,7 @@
-const db = globalThis.__B44_DB__ || { auth:{ isAuthenticated: async()=>false, me: async()=>null }, entities:new Proxy({}, { get:()=>({ filter:async()=>[], get:async()=>null, create:async()=>({}), update:async()=>({}), delete:async()=>({}) }) }), integrations:{ Core:{ UploadFile:async()=>({ file_url:'' }) } } };
+import { db } from "@/api/db";
 
 import { useState } from "react";
-import { Save, X, Upload, Loader2, Film, Image } from "lucide-react";
+import { Save, X, Upload, Loader2 } from "lucide-react";
 
 const results = ["1st Place", "2nd Place", "3rd Place", "Gold", "Silver", "Bronze", "Finalist", "Submission Only Win", "Other"];
 const weightClasses = ["Rooster", "Light Feather", "Feather", "Light", "Middle", "Medium Heavy", "Heavy", "Super Heavy", "Ultra Heavy", "Open Class"];

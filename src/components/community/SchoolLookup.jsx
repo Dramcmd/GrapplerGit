@@ -1,8 +1,8 @@
-const db = globalThis.__B44_DB__ || { auth:{ isAuthenticated: async()=>false, me: async()=>null }, entities:new Proxy({}, { get:()=>({ filter:async()=>[], get:async()=>null, create:async()=>({}), update:async()=>({}), delete:async()=>({}) }) }), integrations:{ Core:{ UploadFile:async()=>({ file_url:'' }) } } };
+import { db } from "@/api/db";
 
 import { useState } from "react";
 
-import { Search, Loader2, MapPin, Globe, ExternalLink } from "lucide-react";
+import { Search, Loader2, MapPin, ExternalLink } from "lucide-react";
 
 export default function SchoolLookup() {
   const [query, setQuery] = useState("");

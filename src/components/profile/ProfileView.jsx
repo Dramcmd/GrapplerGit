@@ -1,10 +1,8 @@
-const db = globalThis.__B44_DB__ || { auth:{ isAuthenticated: async()=>false, me: async()=>null }, entities:new Proxy({}, { get:()=>({ filter:async()=>[], get:async()=>null, create:async()=>({}), update:async()=>({}), delete:async()=>({}) }) }), integrations:{ Core:{ UploadFile:async()=>({ file_url:'' }) } } };
+import { db } from "@/api/db";
 
 import { useState, useEffect } from "react";
 
-import { MapPin, Edit2, Users, Trophy, UserPlus, UserCheck, Instagram, Youtube, Globe, Twitter, Facebook } from "lucide-react";
-import { createPageUrl } from "@/utils";
-import { Link } from "react-router-dom";
+import { MapPin, Edit2, UserPlus, UserCheck, Instagram, Youtube, Globe, Twitter, Facebook } from "lucide-react";
 
 const beltGradients = {
   white: "from-gray-100 to-gray-200",
